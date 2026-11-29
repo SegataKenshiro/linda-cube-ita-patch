@@ -1,0 +1,8 @@
+*.sfc
+*.smc
+*.bin
+*.cue
+*.iso
+*.chd
+*.pce
+.DS_Store

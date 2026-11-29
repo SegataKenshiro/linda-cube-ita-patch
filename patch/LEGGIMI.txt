@@ -1,0 +1,46 @@
+LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.3
+=================================================================
+
+Cos'è
+-----
+Una patch che traduce in italiano Linda³ / Linda Cube per PC Engine Super CD-ROM² (Alfa System / NEC, 1995):
+dialoghi di tutte le scene, menu, schermate di battaglia, nomi di oggetti, animali, equipaggiamenti e abilità.
+Il parlato resta in giapponese (è audio); cinque filmati parlati hanno i sottotitoli in italiano
+(il presentatore della missione dell'Arca, il ricordo della promessa di Ken e Linda, Linda contro i teppisti,
+il padre di Sachiko e un'altra scena). Gli altri filmati parlati non sono ancora sottotitolati. La patch NON contiene il gioco: serve il tuo disco.
+
+Cosa ti serve
+-------------
+- Il gioco originale giapponese, versione Rev 2, in formato .cue/.bin.
+- La System Card 3.0 (o un emulatore che la usa, per esempio Mesen o Mednafen con il BIOS syscard3.pce).
+- Un programma che applica patch xdelta: xdelta3 oppure Delta Patcher (Windows/macOS/Linux).
+
+La patch va applicata alla TRACCIA 02 (la traccia dati), nel formato Redump:
+  dimensione 212.830.128 byte (settori LBA 3793-94281 del disco, pregap compreso).
+- Se hai il set Redump, il file è «Linda 3 (Japan) (Rev 2) (Track 02).bin»: applica la patch direttamente a quello.
+- Se hai un'immagine con un solo .bin, prima va divisa in tracce (per esempio con binmerge -s), poi si patcha la 02.
+
+Impronte SHA-1 della traccia 02 di partenza:
+  - a0b3667691a437e96b844c632a156e2a788a66c9  (dump su cui la patch è stata costruita e provata)
+  - 3296a4db58a92a60dfbd35fc99a8c1943db995e1  (Redump): provata anche su questo. Differisce dall'altro dump
+    solo nel primo secondo del pregap (75 settori che il gioco non legge: a zero nel Redump); la patch li lascia
+    come sono.
+Traccia 02 italiana risultante:
+  - dal Redump 3296a4db…:  5f2681d601ecbb2ce8961f18017e823b5a469f4b
+  - dal dump a0b36676…:    49c5732c6dafb8300ea0a5c11411a9f40c186902
+
+Come si applica
+---------------
+  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda Cube - Italiano v1.3 (Track 02).xdelta" "Track 02 ITA.bin"
+Poi sostituisci la traccia 02 nel .cue con il file nuovo (o rinominalo come l'originale, tenendo una copia).
+Con Delta Patcher: file originale = traccia 02, patch = questo .xdelta, «Apply patch».
+
+Console vera
+------------
+Le modifiche sono solo dati e codice 6280 ordinario (niente trucchi da emulatore). Il disco masterizzato va letto
+con una System Card 3.0 o un Super CD-ROM² / Duo. Le prove sono state fatte in emulazione (Mesen 2).
+
+Note
+----
+- Alcuni nomi sono abbreviati per stare nelle finestre originali (equipaggiamenti, abilità, voci di menu).
+- Il menu di debug del gioco resta spento come nell'originale.
