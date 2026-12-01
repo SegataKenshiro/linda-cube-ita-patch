@@ -9,7 +9,7 @@ tre finali, ognuno con la sua canzone.
 
 Traduzione fatta direttamente dal testo giapponese. ©2026 Segata Kenshiro Italian Translation.
 
-**Versione 1.14 — 1 dicembre 2026.** La patch si scarica dalla pagina [Releases](../../releases)
+**Versione 1.15 — 2 dicembre 2026.** La patch si scarica dalla pagina [Releases](../../releases)
 oppure dalla cartella [`patch`](patch).
 
 | | | |
@@ -46,9 +46,9 @@ Serve anche la System Card 3.0: su console vera, o in un emulatore che la usa (M
 | | |
 |---|---|
 | Dimensione | 212.830.128 byte |
-| CRC32 | `7948F656` |
-| MD5 | `88D92234CFA953FF091347C972E3CDFB` |
-| SHA-1 | `3B36B337B8C861A1DF744BA1D528982202A4C891` |
+| CRC32 | `CE6FDEE6` |
+| MD5 | `73DF5B52281F1FCA2AE25409DFDECE5B` |
+| SHA-1 | `BB4F1ABC3A92EB612FCAB80E8C2D220750402647` |
 
 3. Nel `.cue` sostituisci la traccia 02 con il file nuovo, oppure rinominalo come l'originale tenendo
    una copia. Tutte le altre tracce restano come sono.
@@ -63,6 +63,7 @@ Serve anche la System Card 3.0: su console vera, o in un emulatore che la usa (M
   I filmati restano intatti: un piccolo programma aggiunto al gioco scrive i sottotitoli sopra le immagini.
 - Le **tre canzoni dei finali** — la ninna nanna, «Linda» e «Try Again» — sottotitolate a tempo di musica.
 - I **titoli di coda**, con i nomi di chi ha fatto il gioco in lettere latine.
+- Sotto il titolo, i crediti della traduzione.
 
 ## Scelte di traduzione
 

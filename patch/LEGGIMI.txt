@@ -1,4 +1,4 @@
-LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.14
+LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.15
 ==================================================================
 
 Cos'è
@@ -30,12 +30,12 @@ Impronte SHA-1 della traccia 02 di partenza:
     solo nel primo secondo del pregap (75 settori che il gioco non legge: a zero nel Redump); la patch li lascia
     come sono.
 Traccia 02 italiana risultante:
-  - dal Redump 3296a4db…:  3b36b337b8c861a1df744ba1d528982202a4c891
-  - dal dump a0b36676…:    53b9ec2416ec2cd5b3dcdfaf061be687c81d47c5
+  - dal Redump 3296a4db…:  bb4f1abc3a92eb612fcab80e8c2d220750402647
+  - dal dump a0b36676…:    6f3d35ad822197c67d3fe5e6f8d27d7186a19b05
 
 Come si applica
 ---------------
-  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.14 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
+  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.15 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
 Poi sostituisci la traccia 02 nel .cue con il file nuovo (o rinominalo come l'originale, tenendo una copia).
 Con Delta Patcher: file originale = traccia 02, patch = questo .xdelta, «Apply patch».
 
