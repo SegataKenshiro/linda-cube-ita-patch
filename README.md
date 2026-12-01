@@ -5,13 +5,14 @@ Patch di traduzione in italiano di **Linda³ (Linda Cube)** per PC Engine Super 
 Ken deve salvare coppie di animali su un'Arca prima che una cometa distrugga il pianeta Neo Kenya.
 Traduzione fatta direttamente dal testo giapponese. ©2026 Segata Kenshiro Italian Translation.
 
-**Versione 1.3.** La patch si scarica dalla pagina [Releases](../../releases)
+**Versione 1.14.** La patch si scarica dalla pagina [Releases](../../releases)
 oppure dalla cartella [`patch`](patch).
 
 | | | |
 |---|---|---|
 | ![Cartello](immagini/1-cartello.png) | ![Terreno](immagini/2-terreno.png) | ![Battaglia](immagini/3-battaglia.png) |
-| ![Stato](immagini/4-stato.png) | ![Sottotitoli](immagini/5-sottotitoli.png) | |
+| ![Stato](immagini/4-stato.png) | ![Sottotitoli](immagini/5-sottotitoli.png) | ![Titoli di coda](immagini/6-titoli.png) |
+| ![Canzoni](immagini/7-canzoni.png) | | |
 
 ## Cosa serve
 
@@ -26,16 +27,16 @@ Se hai un'immagine con un solo `.bin`, prima va divisa in tracce (per esempio co
 | Traccia 02 | SHA-1 |
 |---|---|
 | Originale (Redump) | `3296a4db58a92a60dfbd35fc99a8c1943db995e1` |
-| Italiana risultante | `5f2681d601ecbb2ce8961f18017e823b5a469f4b` |
+| Italiana risultante | `3b36b337b8c861a1df744ba1d528982202a4c891` |
 
 La patch funziona anche su un altro dump che differisce dal Redump solo nel primo secondo del pregap
-(SHA-1 `a0b3667691a437e96b844c632a156e2a788a66c9`, risultato `49c5732c6dafb8300ea0a5c11411a9f40c186902`).
+(SHA-1 `a0b3667691a437e96b844c632a156e2a788a66c9`, risultato `53b9ec2416ec2cd5b3dcdfaf061be687c81d47c5`).
 Il gioco non è incluso e non lo sarà mai.
 
 ## Come applicare
 
 ```
-xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.3 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
+xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.14 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
 ```
 
 Poi sostituisci la traccia 02 nel `.cue` con il file nuovo (o rinominalo come l'originale, tenendo una
@@ -46,11 +47,17 @@ copia). Con Delta Patcher: file originale = traccia 02, patch = il file `.xdelta
 - I dialoghi di tutte le scene.
 - Menu, schermate di battaglia, nomi di oggetti, animali, equipaggiamenti e abilità.
 - Cartelli dei luoghi.
-- Sottotitoli italiani in cinque filmati parlati.
+- Sottotitoli italiani in tutti i tredici filmati parlati, compreso il dialogo dei bambini sull'altalena
+  (traccia audio del CD) e le battute di Linda nella scena del bacio, diverse secondo lo scenario.
+- Le tre canzoni dei finali (la ninna nanna, «Linda» e «Try Again»), sottotitolate a tempo.
+- I titoli di coda, con i nomi di chi ha fatto il gioco in lettere latine.
 
 ## Cosa resta in giapponese
 
-- Il parlato (è audio). Gli altri filmati parlati non sono ancora sottotitolati.
+- Il parlato e il canto (sono audio): sono sottotitolati.
+- Pochi nomi nei titoli di coda di cui non si è trovata una lettura sicura: restano nei caratteri originali.
+- La breve ninna nanna che Angela canta a Ozport: suona sulla mappa, non in un filmato, e non ha un posto
+  dove scrivere un testo a tempo (spiegato nel LEGGIMI). La stessa canzone, intera, è sottotitolata nel finale 1.
 
 ## Note tecniche
 

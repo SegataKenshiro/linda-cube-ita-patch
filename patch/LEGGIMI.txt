@@ -1,13 +1,17 @@
-LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.3
-=================================================================
+LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.14
+==================================================================
 
 Cos'è
 -----
 Una patch che traduce in italiano Linda³ / Linda Cube per PC Engine Super CD-ROM² (Alfa System / NEC, 1995):
 dialoghi di tutte le scene, menu, schermate di battaglia, nomi di oggetti, animali, equipaggiamenti e abilità.
-Il parlato resta in giapponese (è audio); cinque filmati parlati hanno i sottotitoli in italiano
-(il presentatore della missione dell'Arca, il ricordo della promessa di Ken e Linda, Linda contro i teppisti,
-il padre di Sachiko e un'altra scena). Gli altri filmati parlati non sono ancora sottotitolati. La patch NON contiene il gioco: serve il tuo disco.
+Il parlato resta in giapponese (è audio); tutti i tredici filmati parlati hanno i sottotitoli in italiano,
+compreso il dialogo dei bambini sull'altalena (che è una traccia audio del CD) e le battute di Linda nella scena del
+bacio, diverse secondo lo scenario. Anche le tre canzoni dei finali hanno i sottotitoli in italiano: la ninna nanna e «Linda» (tradotte dalla versione
+inglese dei fan di Eight Mansions) e «Try Again».
+Anche i titoli di coda sono in italiano, con i nomi di chi ha fatto il gioco scritti in lettere latine; i pochi nomi
+di cui non si è trovata una lettura sicura restano nei caratteri giapponesi originali.
+La patch NON contiene il gioco: serve il tuo disco.
 
 Cosa ti serve
 -------------
@@ -26,12 +30,12 @@ Impronte SHA-1 della traccia 02 di partenza:
     solo nel primo secondo del pregap (75 settori che il gioco non legge: a zero nel Redump); la patch li lascia
     come sono.
 Traccia 02 italiana risultante:
-  - dal Redump 3296a4db…:  5f2681d601ecbb2ce8961f18017e823b5a469f4b
-  - dal dump a0b36676…:    49c5732c6dafb8300ea0a5c11411a9f40c186902
+  - dal Redump 3296a4db…:  3b36b337b8c861a1df744ba1d528982202a4c891
+  - dal dump a0b36676…:    53b9ec2416ec2cd5b3dcdfaf061be687c81d47c5
 
 Come si applica
 ---------------
-  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda Cube - Italiano v1.3 (Track 02).xdelta" "Track 02 ITA.bin"
+  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.14 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
 Poi sostituisci la traccia 02 nel .cue con il file nuovo (o rinominalo come l'originale, tenendo una copia).
 Con Delta Patcher: file originale = traccia 02, patch = questo .xdelta, «Apply patch».
 
@@ -44,3 +48,7 @@ Note
 ----
 - Alcuni nomi sono abbreviati per stare nelle finestre originali (equipaggiamenti, abilità, voci di menu).
 - Il menu di debug del gioco resta spento come nell'originale.
+- La breve ninna nanna che Angela canta nel locale di Ozport (se le chiedi di cantare e le lasci la mancia) NON ha
+  i sottotitoli: lì la canzone non fa parte di un filmato ma suona sulla mappa, mentre puoi muoverti, e il gioco non
+  ha un posto dove scrivere un testo a tempo. Servirebbe un sistema nuovo dentro il programma principale, con rischi
+  per tutte le mappe, per poco più di un minuto di musica. La stessa canzone, intera e sottotitolata, è nel finale 1.
