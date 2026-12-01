@@ -14,9 +14,9 @@ oppure dalla cartella [`patch`](patch).
 
 | | | |
 |---|---|---|
-| ![Cartello](immagini/1-cartello.png) | ![Terreno](immagini/2-terreno.png) | ![Battaglia](immagini/3-battaglia.png) |
-| ![Stato](immagini/4-stato.png) | ![Sottotitoli](immagini/5-sottotitoli.png) | ![Canzoni](immagini/7-canzoni.png) |
-| ![Titoli di coda](immagini/6-titoli.png) | | |
+| ![Titolo](immagini/0-titolo.png) | ![Cartello](immagini/1-cartello.png) | ![Terreno](immagini/2-terreno.png) |
+| ![Battaglia](immagini/3-battaglia.png) | ![Stato](immagini/4-stato.png) | ![Sottotitoli](immagini/5-sottotitoli.png) |
+| ![Canzoni](immagini/7-canzoni.png) | ![Titoli di coda](immagini/6-titoli.png) | |
 
 ## Cosa serve
 
