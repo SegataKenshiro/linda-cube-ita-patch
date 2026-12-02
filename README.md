@@ -9,6 +9,11 @@ tre finali, ognuno con la sua canzone.
 
 Traduzione fatta direttamente dal testo giapponese. ©2026 Segata Kenshiro Italian Translation.
 
+> ⚠️ **Versione di prova con errori noti.** Giocando sono emersi difetti che stiamo correggendo: alcune frasi
+> non tradotte (che appaiono come caratteri senza senso), riquadri di selezione e finestre di menu misurati sul
+> giapponese, i ruoli dello staff nell'introduzione ancora in giapponese, e un italiano in molti punti troppo rigido.
+> È in corso una revisione completa: la prossima versione li correggerà.
+
 **Versione 1.15 — 2 dicembre 2026.** La patch si scarica dalla pagina [Releases](../../releases)
 oppure dalla cartella [`patch`](patch).
 
