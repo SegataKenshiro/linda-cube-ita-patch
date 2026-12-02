@@ -9,12 +9,12 @@ tre finali, ognuno con la sua canzone.
 
 Traduzione fatta direttamente dal testo giapponese. ©2026 Segata Kenshiro Italian Translation.
 
-> ⚠️ **Versione di prova con errori noti.** Giocando sono emersi difetti che stiamo correggendo: alcune frasi
-> non tradotte (che appaiono come caratteri senza senso), riquadri di selezione e finestre di menu misurati sul
-> giapponese, i ruoli dello staff nell'introduzione ancora in giapponese, e un italiano in molti punti troppo rigido.
-> È in corso una revisione completa: la prossima versione li correggerà.
+> ℹ️ **v1.16: corretti i difetti segnalati nella versione di prova.** Revisione completa del testo, recuperate
+> circa 700 frasi che restavano in giapponese o uscivano come caratteri senza senso (fra cui il discorso del Capo),
+> ruoli dello staff nell'introduzione in italiano, riquadri delle scelte e finestre dei menu misurati sull'italiano.
+> Provata in emulazione; la prova su console vera è in corso: segnalazioni benvenute nelle [Issues](../../issues).
 
-**Versione 1.15 — 2 dicembre 2026.** La patch si scarica dalla pagina [Releases](../../releases)
+**Versione 1.16 — 2 dicembre 2026.** La patch si scarica dalla pagina [Releases](../../releases)
 oppure dalla cartella [`patch`](patch).
 
 | | | |
@@ -51,16 +51,17 @@ Serve anche la System Card 3.0: su console vera, o in un emulatore che la usa (M
 | | |
 |---|---|
 | Dimensione | 212.830.128 byte |
-| CRC32 | `CE6FDEE6` |
-| MD5 | `73DF5B52281F1FCA2AE25409DFDECE5B` |
-| SHA-1 | `BB4F1ABC3A92EB612FCAB80E8C2D220750402647` |
+| CRC32 | `EEA705BB` |
+| MD5 | `AC5B5D0ABDD60B45BC3C12BA08AA0078` |
+| SHA-1 | `24E6D237CCBE3D94DEECEF1088431370AC75B3B8` |
 
 3. Nel `.cue` sostituisci la traccia 02 con il file nuovo, oppure rinominalo come l'originale tenendo
    una copia. Tutte le altre tracce restano come sono.
 
 ## Cosa è tradotto
 
-- I dialoghi di tutte le scene, compresi i cartelli dei luoghi (allargati per l'italiano).
+- I dialoghi di tutte le scene, compresi il discorso del Capo e i cartelli dei luoghi (allargati per l'italiano).
+- L'introduzione, con i ruoli e i nomi dello staff.
 - Menu, schermate di battaglia, nomi di oggetti, animali, equipaggiamenti e abilità.
 - La griglia per scrivere il nome della figlia, con le lettere latine.
 - **Sottotitoli** in tutti i tredici filmati parlati, compreso il dialogo dei bambini sull'altalena
@@ -89,9 +90,15 @@ Serve anche la System Card 3.0: su console vera, o in un emulatore che la usa (M
 - Le modifiche sono solo dati e codice 6280 ordinario, senza trucchi da emulatore, e il disco resta
   della stessa grandezza: va su un CD masterizzato letto da una System Card 3.0 o da un Super CD-ROM² / Duo.
 - Provata nell'emulatore Mesen 2: tutti i filmati sottotitolati e i titoli di coda sono stati controllati
-  a schermo, riga per riga, con le foto dell'emulatore. Non è ancora stata provata su console vera: segnalazioni benvenute
+  a schermo, riga per riga, con le foto dell'emulatore; nel disco finale nessuna scena ha più frasi giapponesi rimaste. Non è ancora stata provata su console vera: segnalazioni benvenute
   nelle [Issues](../../issues).
 - Il menu di debug del gioco resta spento come nell'originale.
+- **Scena d'apertura (la casa di Ken):** il testo italiano non entrava nello spazio che il gioco tiene in
+  memoria per quella scena, già pieno fino all'ultimo byte. Una parte delle battute resta quindi sul disco e un
+  piccolo caricatore aggiunto al gioco la legge dal CD solo quando serve: lì può esserci un attimo di
+  caricamento in più (se stesse suonando una musica dal CD, si fermerebbe per circa 3 secondi e ripartirebbe;
+  nelle stanze interessate, nelle prove, la musica non è del CD). Dettagli nel `LEGGIMI.txt`.
+- Il carattere del gioco non ha Ì Ò Ù maiuscole: dove servono si scrive PIU', MORI'.
 - Dello stesso autore: [hokuto5-ita-patch](https://github.com/SegataKenshiro/hokuto5-ita-patch)
   (Hokuto no Ken 5, Super Famicom), [hokuto4-ita-patch](https://github.com/SegataKenshiro/hokuto4-ita-patch)
   (Hokuto no Ken 4, Famicom), [segata-ita-patch](https://github.com/SegataKenshiro/segata-ita-patch)

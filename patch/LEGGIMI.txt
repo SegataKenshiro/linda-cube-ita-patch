@@ -1,10 +1,11 @@
-LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.15
+LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.16
 ==================================================================
 
 Cos'è
 -----
 Una patch che traduce in italiano Linda³ / Linda Cube per PC Engine Super CD-ROM² (Alfa System / NEC, 1995):
-dialoghi di tutte le scene, menu, schermate di battaglia, nomi di oggetti, animali, equipaggiamenti e abilità.
+dialoghi di tutte le scene (compreso il discorso del Capo), menu, schermate di battaglia,
+l'introduzione con i ruoli dello staff, nomi di oggetti, animali, equipaggiamenti e abilità.
 Il parlato resta in giapponese (è audio); tutti i tredici filmati parlati hanno i sottotitoli in italiano,
 compreso il dialogo dei bambini sull'altalena (che è una traccia audio del CD) e le battute di Linda nella scena del
 bacio, diverse secondo lo scenario. Anche le tre canzoni dei finali hanno i sottotitoli in italiano: la ninna nanna e «Linda» (tradotte dalla versione
@@ -12,6 +13,17 @@ inglese dei fan di Eight Mansions) e «Try Again».
 Anche i titoli di coda sono in italiano, con i nomi di chi ha fatto il gioco scritti in lettere latine; i pochi nomi
 di cui non si è trovata una lettura sicura restano nei caratteri giapponesi originali.
 La patch NON contiene il gioco: serve il tuo disco.
+
+Novità della v1.16
+------------------
+- Revisione completa di tutto il testo: italiano più naturale, termini resi uniformi in tutto il gioco
+  (per esempio il personale ti dà del «lei», «la presidente», «il Trans-Cargo», «la Mano Santa»).
+- Recuperate circa 700 frasi che restavano in giapponese o uscivano come caratteri senza senso: il discorso del
+  Capo prima dell'assalto, parti di altre undici scene e i messaggi di sistema (battaglie, menu).
+- L'introduzione ha i ruoli e i nomi dello staff in italiano.
+- I riquadri delle scelte e le finestre dei negozi sono misurati sulle parole italiane.
+- Nella schermata di stato il ritratto non copre più i dati.
+- Corrette le cifre che il gioco «mangiava» dopo certi comandi (per esempio «3, 2, 1, GO!»).
 
 Cosa ti serve
 -------------
@@ -30,12 +42,12 @@ Impronte SHA-1 della traccia 02 di partenza:
     solo nel primo secondo del pregap (75 settori che il gioco non legge: a zero nel Redump); la patch li lascia
     come sono.
 Traccia 02 italiana risultante:
-  - dal Redump 3296a4db…:  bb4f1abc3a92eb612fcab80e8c2d220750402647
-  - dal dump a0b36676…:    6f3d35ad822197c67d3fe5e6f8d27d7186a19b05
+  - dal Redump 3296a4db…:  24e6d237ccbe3d94deecef1088431370ac75b3b8
+  - dal dump a0b36676…:    230d71c63a5f5e053b1ad7dd2e5e6abd5ba16703
 
 Come si applica
 ---------------
-  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.15 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
+  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.16 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
 Poi sostituisci la traccia 02 nel .cue con il file nuovo (o rinominalo come l'originale, tenendo una copia).
 Con Delta Patcher: file originale = traccia 02, patch = questo .xdelta, «Apply patch».
 
@@ -52,3 +64,11 @@ Note
   i sottotitoli: lì la canzone non fa parte di un filmato ma suona sulla mappa, mentre puoi muoverti, e il gioco non
   ha un posto dove scrivere un testo a tempo. Servirebbe un sistema nuovo dentro il programma principale, con rischi
   per tutte le mappe, per poco più di un minuto di musica. La stessa canzone, intera e sottotitolata, è nel finale 1.
+- Scena d'apertura (la casa di Ken): il testo italiano è più lungo del giapponese e non entrava nello spazio
+  che il gioco tiene in memoria per quella scena, già pieno fino all'ultimo byte. La soluzione adottata: una
+  parte dei dialoghi di quella scena (due blocchi di battute) resta sul disco e il gioco la legge dal CD solo
+  quando serve, con un piccolo caricatore aggiunto al programma. In pratica: in quei momenti può esserci un
+  attimo di caricamento in più; se in quel punto stesse suonando una musica dal CD, si fermerebbe per circa
+  3 secondi e ripartirebbe da capo (nelle stanze interessate, nelle prove, la musica non è del CD e non si
+  ferma). Il resto del gioco non cambia.
+- Le lettere accentate maiuscole Ì Ò Ù non esistono nel carattere del gioco: dove servono si scrive PIU', MORI'.
