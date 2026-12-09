@@ -9,12 +9,12 @@ tre finali, ognuno con la sua canzone.
 
 Traduzione fatta direttamente dal testo giapponese. ©2026 Segata Kenshiro Italian Translation.
 
-> ℹ️ **v1.16: corretti i difetti segnalati nella versione di prova.** Revisione completa del testo, recuperate
-> circa 700 frasi che restavano in giapponese o uscivano come caratteri senza senso (fra cui il discorso del Capo),
-> ruoli dello staff nell'introduzione in italiano, riquadri delle scelte e finestre dei menu misurati sull'italiano.
+> ℹ️ **v1.17: corretti i difetti trovati giocando.** Narrazione dell'introduzione sottotitolata; voli Birdline
+> che portavano nella città sbagliata; 50 dialoghi lunghi che uscivano come «;H…!»; scritte nel carattere piccolo,
+> schermata dei salvataggi, scheda del Ranger, negozi e cartelli dei luoghi sistemati. Elenco completo nel LEGGIMI.
 > Provata in emulazione; la prova su console vera è in corso: segnalazioni benvenute nelle [Issues](../../issues).
 
-**Versione 1.16 — 2 dicembre 2026.** La patch si scarica dalla pagina [Releases](../../releases)
+**Versione 1.17 — 3 dicembre 2026.** La patch si scarica dalla pagina [Releases](../../releases)
 oppure dalla cartella [`patch`](patch).
 
 | | | |
@@ -51,9 +51,9 @@ Serve anche la System Card 3.0: su console vera, o in un emulatore che la usa (M
 | | |
 |---|---|
 | Dimensione | 212.830.128 byte |
-| CRC32 | `EEA705BB` |
-| MD5 | `AC5B5D0ABDD60B45BC3C12BA08AA0078` |
-| SHA-1 | `24E6D237CCBE3D94DEECEF1088431370AC75B3B8` |
+| CRC32 | `CCC44A6C` |
+| MD5 | `48E1CB67FC4FFE8ED5F51BCF72BD96D1` |
+| SHA-1 | `2A90948697B3F46C528B65A727BDBF761C8616CC` |
 
 3. Nel `.cue` sostituisci la traccia 02 con il file nuovo, oppure rinominalo come l'originale tenendo
    una copia. Tutte le altre tracce restano come sono.

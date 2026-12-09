@@ -1,11 +1,11 @@
-LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.16
+LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.17
 ==================================================================
 
 Cos'è
 -----
 Una patch che traduce in italiano Linda³ / Linda Cube per PC Engine Super CD-ROM² (Alfa System / NEC, 1995):
 dialoghi di tutte le scene (compreso il discorso del Capo), menu, schermate di battaglia,
-l'introduzione con i ruoli dello staff, nomi di oggetti, animali, equipaggiamenti e abilità.
+l'introduzione con i ruoli dello staff e la narrazione sottotitolata, nomi di oggetti, animali, equipaggiamenti e abilità.
 Il parlato resta in giapponese (è audio); tutti i tredici filmati parlati hanno i sottotitoli in italiano,
 compreso il dialogo dei bambini sull'altalena (che è una traccia audio del CD) e le battute di Linda nella scena del
 bacio, diverse secondo lo scenario. Anche le tre canzoni dei finali hanno i sottotitoli in italiano: la ninna nanna e «Linda» (tradotte dalla versione
@@ -13,6 +13,24 @@ inglese dei fan di Eight Mansions) e «Try Again».
 Anche i titoli di coda sono in italiano, con i nomi di chi ha fatto il gioco scritti in lettere latine; i pochi nomi
 di cui non si è trovata una lettura sicura restano nei caratteri giapponesi originali.
 La patch NON contiene il gioco: serve il tuo disco.
+
+Novità della v1.17
+------------------
+- Sottotitolata la narrazione dell'introduzione (la voce che accompagna «A.M.D. 1999» e la cometa).
+- Allargati altri cartelli dei luoghi che andavano a capo e mostravano solo la fine della scritta
+  (per esempio «Sede Ranger, p. terra, banca», «Banca, animali, equip. e c.»).
+- Le scritte nel carattere piccolo (per esempio «TRANS-CARGO IN» dopo una cattura, «HP», «BP», «SELECT»)
+  uscivano come kanji senza senso: ora sono in lettere semplici maiuscole, come nell'originale.
+- Schermata dei salvataggi: il luogo usciva in simboli senza senso; ora è «A 1° anno est. HARDIA».
+- Scheda del Ranger (telefono): il luogo usciva tagliato; ora è sulla terza riga.
+- Negozi: le etichette 攻/守 davanti ai valori sono ora «A» (attacco) e «D» (difesa).
+- Viaggi in Birdline: la lista delle destinazioni scorreva di una riga (mancava Ozport) e il volo partiva
+  per la città sbagliata; ora è identica all'originale. Nomi delle città e titolo non più tagliati.
+- Battaglia: corretto il messaggio «Qualcuno spunta in…», che usciva storpiato.
+- I crediti della traduzione compaiono anche sul titolo dell'animazione automatica.
+- 50 dialoghi lunghi (per esempio il «nido d'amore» nella guardiola dell'Arca, la regola della lotteria)
+  superavano il limite del gioco di 255 byte per messaggio: al loro posto usciva solo «;H…!» (l'avviso
+  «troppo lungo» del gioco). Ora sono accorciati e si leggono per intero.
 
 Novità della v1.16
 ------------------
@@ -42,12 +60,12 @@ Impronte SHA-1 della traccia 02 di partenza:
     solo nel primo secondo del pregap (75 settori che il gioco non legge: a zero nel Redump); la patch li lascia
     come sono.
 Traccia 02 italiana risultante:
-  - dal Redump 3296a4db…:  24e6d237ccbe3d94deecef1088431370ac75b3b8
-  - dal dump a0b36676…:    230d71c63a5f5e053b1ad7dd2e5e6abd5ba16703
+  - dal Redump 3296a4db…:  2a90948697b3f46c528b65a727bdbf761c8616cc
+  - dal dump a0b36676…:    26cd7f13aa07f3b92049470718f22b4bf938769b
 
 Come si applica
 ---------------
-  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.16 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
+  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.17 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
 Poi sostituisci la traccia 02 nel .cue con il file nuovo (o rinominalo come l'originale, tenendo una copia).
 Con Delta Patcher: file originale = traccia 02, patch = questo .xdelta, «Apply patch».
 
