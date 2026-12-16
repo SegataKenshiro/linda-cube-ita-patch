@@ -1,4 +1,4 @@
-LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.17
+LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.18
 ==================================================================
 
 Cos'è
@@ -13,6 +13,14 @@ inglese dei fan di Eight Mansions) e «Try Again».
 Anche i titoli di coda sono in italiano, con i nomi di chi ha fatto il gioco scritti in lettere latine; i pochi nomi
 di cui non si è trovata una lettura sicura restano nei caratteri giapponesi originali.
 La patch NON contiene il gioco: serve il tuo disco.
+
+Novità della v1.18
+------------------
+- Equipaggiamento: togliendo un pezzo restava la coda del nome di prima («Nessun abitoio»);
+  senza scarpe usciva «Nitaia». Ora: «Nessuna arma», «Nessun abito», «Niente in testa», «Niente ai piedi».
+- Battaglia: i comandi «Punta …!!» e «Proteggi …!!» uscivano storpiati (dalla v1.16); ora sono di nuovo giusti.
+- Segreteria telefonica: nell'elenco dei messaggi il «!» di «Sono il Capo!» andava a capo da solo.
+- Pausa (SELECT): passando da «Veloce» alla velocità massima restava «Max ce»; ora si chiama «Turbo».
 
 Novità della v1.17
 ------------------
@@ -60,12 +68,12 @@ Impronte SHA-1 della traccia 02 di partenza:
     solo nel primo secondo del pregap (75 settori che il gioco non legge: a zero nel Redump); la patch li lascia
     come sono.
 Traccia 02 italiana risultante:
-  - dal Redump 3296a4db…:  2a90948697b3f46c528b65a727bdbf761c8616cc
-  - dal dump a0b36676…:    26cd7f13aa07f3b92049470718f22b4bf938769b
+  - dal Redump 3296a4db…:  eef4db8eef1735e9581cb422387e4f0e666af473
+  - dal dump a0b36676…:    078148baf7d660fd7a92d199db74ad85278a8340
 
 Come si applica
 ---------------
-  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.17 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
+  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.18 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
 Poi sostituisci la traccia 02 nel .cue con il file nuovo (o rinominalo come l'originale, tenendo una copia).
 Con Delta Patcher: file originale = traccia 02, patch = questo .xdelta, «Apply patch».
 
