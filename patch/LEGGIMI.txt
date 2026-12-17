@@ -1,4 +1,4 @@
-LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.18
+LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.19
 ==================================================================
 
 Cos'è
@@ -13,6 +13,13 @@ inglese dei fan di Eight Mansions) e «Try Again».
 Anche i titoli di coda sono in italiano, con i nomi di chi ha fatto il gioco scritti in lettere latine; i pochi nomi
 di cui non si è trovata una lettura sicura restano nei caratteri giapponesi originali.
 La patch NON contiene il gioco: serve il tuo disco.
+
+Novità della v1.19
+------------------
+- Schermata dei salvataggi: i nomi di città da 8 lettere (per esempio KOSIKATA) andavano a capo.
+- Battle Park riletto tutto contro il giapponese: i tunnel sono «a est e a ovest della cupola»,
+  il cartello della tenda è «Tenda di lotta».
+- Le statue dei piedistalli si chiamano ovunque come nell'inventario: «idolo rosso», «idolo blu»…
 
 Novità della v1.18
 ------------------
@@ -68,12 +75,12 @@ Impronte SHA-1 della traccia 02 di partenza:
     solo nel primo secondo del pregap (75 settori che il gioco non legge: a zero nel Redump); la patch li lascia
     come sono.
 Traccia 02 italiana risultante:
-  - dal Redump 3296a4db…:  eef4db8eef1735e9581cb422387e4f0e666af473
-  - dal dump a0b36676…:    078148baf7d660fd7a92d199db74ad85278a8340
+  - dal Redump 3296a4db…:  df8e03ec3d9bc83d9f123a25ddf2136512e7b21b
+  - dal dump a0b36676…:    44143c62c2b9a3652a844a26c222b9fe9f38c95f
 
 Come si applica
 ---------------
-  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.18 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
+  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.19 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
 Poi sostituisci la traccia 02 nel .cue con il file nuovo (o rinominalo come l'originale, tenendo una copia).
 Con Delta Patcher: file originale = traccia 02, patch = questo .xdelta, «Apply patch».
 
