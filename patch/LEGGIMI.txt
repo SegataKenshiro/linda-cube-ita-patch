@@ -1,4 +1,4 @@
-LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.21
+LINDA CUBE (PC Engine Super CD-ROM²) — TRADUZIONE ITALIANA v1.22
 ==================================================================
 
 Cos'è
@@ -10,9 +10,46 @@ Il parlato resta in giapponese (è audio); tutti i tredici filmati parlati hanno
 compreso il dialogo dei bambini sull'altalena (che è una traccia audio del CD) e le battute di Linda nella scena del
 bacio, diverse secondo lo scenario. Anche le tre canzoni dei finali hanno i sottotitoli in italiano: la ninna nanna e «Linda» (tradotte dalla versione
 inglese dei fan di Eight Mansions) e «Try Again».
-Anche i titoli di coda sono in italiano, con i nomi di chi ha fatto il gioco scritti in lettere latine; i pochi nomi
+Anche i titoli di coda sono in italiano, con i nomi di chi ha fatto il gioco scritti in lettere latine; i due nomi
 di cui non si è trovata una lettura sicura restano nei caratteri giapponesi originali.
 La patch NON contiene il gioco: serve il tuo disco.
+
+Novità della v1.22
+------------------
+- Riquadri di selezione: il riquadro tratteggiato ora è largo quanto la parola su cui sta, in tutte le domande, nei menu,
+  negli elenchi, nella griglia delle mosse in battaglia e nella conferma del nome della figlia e dei cani. Prima sbordava
+  sulla scelta vicina o tagliava la parola (482 riquadri sbagliati in 210 domande).
+- Scelte: in 14 domande i tasti su e giù non funzionavano o saltavano alla risposta sbagliata. In 21 la prima riga della
+  domanda scorreva via proprio mentre si doveva rispondere (per esempio quelle notturne di Linda). Ora vanno tutte.
+- Finale: l'epilogo era ancora tutto in giapponese, sia quello di chi parte con troppo pochi animali sia quello di chi ne ha
+  presi 90 o più, e così la pagina dei complimenti per le 100 specie. Ora è in italiano. E la voce che chiama la figlia per
+  nome si sente anche se il nome l'hai scelto tu: prima restava muta.
+- Il vestito da sposa: nel filmato in cui Linda chiede un parere, «Sì» e «No» erano in giapponese.
+- Sottotitoli dei filmati: vanno a capo dove la frase respira, invece che dove capitava («… la mia / Ann…»). E in due punti, per un
+  attimo, al posto della scritta passava una striscia di quadretti colorati: tolta.
+- Testi: riletti tutti tre volte, due accanto al giapponese e una solo in italiano. Circa 2.500 ritoccati: senso,
+  naturalezza, refusi, punteggiatura, nomi uguali dappertutto.
+- Spazi: quasi 1.200 frasi dei dialoghi e più di cento messaggi di battaglia e di sistema avevano uno spazio di troppo,
+  quasi sempre prima di un segno («!!», «…»). Tolti tutti.
+- Righe: le frasi e i titoli che andavano a capo da soli o scorrevano via ora stanno nella loro finestra («Cure per cani»,
+  «Classifica», «Registra animali», elenco delle telefonate, soldi in banca…).
+- Schermata della stagione e degli obiettivi: la data spariva e i numeri andavano a capo.
+- Armi: dalla tredicesima in poi ogni arma mostrava il nome di un'altra (dalla v1.0).
+- Battaglia: gli ordini al cane «Punta…!!» e «Proteggi…!!» uscivano ancora storpiati («Pucaa Ken»), e così gli stati «K.O.»,
+  «Inv.» e «Immobile»; due stati insieme si leggevano attaccati («CaosVeleno»); «Dxtigre att.!» ora è una frase; un messaggio
+  diceva ancora «ケンたち» in giapponese.
+- Numeri attaccati alle parole nei passaggi di livello, in battaglia e nella scheda degli animali («HP max156», «Attacco48»):
+  ora c'è lo spazio.
+- Classifica dell'arena dei cani: era scritta in verticale come quella giapponese e non si capiva niente. Ora è un elenco coi
+  gradi e i nomi.
+- Equipaggiamento speciale: «Guanto caccia», «Tuta bio» e «Tiara da sposa» si leggono interi.
+- Negozi: nella finestra della quantità «capi» era attaccato al numero («03/03capi»).
+- Deposito: la riga di «Ritira» era rimasta in giapponese (usciva come lettere a caso); «Deposita» non va più a capo.
+- Dialoghi che escono una sillaba alla volta (MC Alice, le voci che si sentono da dietro la porta): alcuni erano illeggibili.
+- Salvataggi: i posti fuori dalle città uscivano come ideogrammi a caso; tradotta la scritta di chi ha preso 100 specie.
+- Mappe: parlando da certi lati a persone e oggetti che stanno fermi, il gioco poteva cambiargli figura. Era colpa della
+  traduzione, non del gioco: ora restano com'erano.
+- Stagioni e direzioni scritte per intero («primavera», «da destra»).
 
 Novità della v1.21
 ------------------
@@ -81,8 +118,9 @@ Cosa ti serve
 
 La patch va applicata alla TRACCIA 02 (la traccia dati), nel formato Redump:
   dimensione 212.830.128 byte (settori LBA 3793-94281 del disco, pregap compreso).
-- Se hai il set Redump, il file è «Linda 3 (Japan) (Rev 2) (Track 02).bin»: applica la patch direttamente a quello.
+- Se hai il set Redump, la traccia 02 è già un file a parte: «Linda^3 (Japan) (Rev 2) (Track 02).bin», o un nome simile.
 - Se hai un'immagine con un solo .bin, prima va divisa in tracce (per esempio con binmerge -s), poi si patcha la 02.
+  Insieme alle tracce esce anche un .cue nuovo: da lì in poi usa quello, perché il vecchio indica ancora il .bin unico.
 
 Impronte SHA-1 della traccia 02 di partenza:
   - a0b3667691a437e96b844c632a156e2a788a66c9  (dump su cui la patch è stata costruita e provata)
@@ -90,24 +128,40 @@ Impronte SHA-1 della traccia 02 di partenza:
     solo nel primo secondo del pregap (75 settori che il gioco non legge: a zero nel Redump); la patch li lascia
     come sono.
 Traccia 02 italiana risultante:
-  - dal Redump 3296a4db…:  c3803d625987e05512472ee6e790ddf609033f0b
-  - dal dump a0b36676…:    383c9b1e07442ed816c94d0980e702b9c1bd7ebb
+  - dal Redump 3296a4db…:  0f2ad49106a5fe0709a66ed5aa21c2d679aa52a1
+  - dal dump a0b36676…:    7df6b0a34276f9377a782e4abc1430abe5fe5bb9
 
 Come si applica
 ---------------
-  xdelta3 -d -s "Linda 3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.21 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
-Poi sostituisci la traccia 02 nel .cue con il file nuovo (o rinominalo come l'originale, tenendo una copia).
-Con Delta Patcher: file originale = traccia 02, patch = questo .xdelta, «Apply patch».
+Parti sempre dalla traccia 02 giapponese originale, non da una già tradotta: sopra una versione precedente la patch si
+rifiuta («checksum mismatch») e il disco non viene.
+
+Con xdelta3 da riga di comando, che scrive un file nuovo (se la tua traccia ha un altro nome, metti il suo):
+  xdelta3 -d -s "Linda^3 (Japan) (Rev 2) (Track 02).bin" "Linda 3 (Japan) (Rev 2) (Track 02) [Italian Translation Patch v1.22 Segata Kenshiro].xdelta" "Track 02 ITA.bin"
+  La traccia italiana è «Track 02 ITA.bin».
+
+Con Delta Patcher: usalo su una COPIA della traccia 02. Non crea un file nuovo: scrive sopra quello che scegli.
+  In «Original file» metti la copia, in «XDelta patch» questo .xdelta, poi premi «Apply patch». La traccia italiana è la copia.
+
+Alla fine, in tutti e due i casi: tieni la traccia italiana nella cartella del disco, apri il .cue con un editor di testo
+e scrivi il suo nome al posto di quello della traccia 02. Oppure, senza toccare il .cue, sposta altrove l'originale e dai
+il suo nome alla traccia italiana. Le altre tracce restano come sono.
+
+Questa patch è stata provata col motore di xdelta (3.1.1) che sta dentro Delta Patcher 3.1.6: da tutti e due i dump qui
+sopra esce la traccia con l'impronta giusta.
 
 Console vera
 ------------
 Le modifiche sono solo dati e codice 6280 ordinario (niente trucchi da emulatore). Il disco masterizzato va letto
-con una System Card 3.0 o un Super CD-ROM² / Duo. Le prove sono state fatte in emulazione (Mesen 2).
+con una System Card 3.0 o un Super CD-ROM² / Duo. Le prove sono state fatte in emulazione (Mesen 2 e
+Geargrafx): su una console vera non è ancora stato provato.
 
 Note
 ----
 - Alcuni nomi sono abbreviati per stare nelle finestre originali (equipaggiamenti, abilità, voci di menu).
 - Il menu di debug del gioco resta spento come nell'originale.
+- Se usi i salvataggi istantanei dell'emulatore (savestate): quelli fatti con una versione precedente della patch si portano
+  dietro pezzi del disco vecchio e possono mostrare lettere a caso. Riparti da un salvataggio fatto nel gioco: quelli restano buoni.
 - La breve ninna nanna che Angela canta nel locale di Ozport (se le chiedi di cantare e le lasci la mancia) NON ha
   i sottotitoli: lì la canzone non fa parte di un filmato ma suona sulla mappa, mentre puoi muoverti, e il gioco non
   ha un posto dove scrivere un testo a tempo. Servirebbe un sistema nuovo dentro il programma principale, con rischi
