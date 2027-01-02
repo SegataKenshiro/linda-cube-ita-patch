@@ -136,6 +136,10 @@ I sottotitoli della ninna nanna e di «Linda» sono tradotti dalla versione ingl
 
 Opera amatoriale gratuita, non affiliata ad Alfa System, NEC né ai titolari dei diritti di Linda³.
 
+## Sostienimi
+
+Il mio lavoro è gratis e lo resterà sempre ma, se ti va, puoi offrirmi un caffè su [Ko-fi](https://ko-fi.com/segatakenshiro)!
+
 ---
 
 **English:** Italian translation patch for Linda³ / Linda Cube (PC Engine Super CD-ROM², 1995): full text,
